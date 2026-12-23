@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "passiveanimalfarm:item/passive_farm_block"
+  }
+}

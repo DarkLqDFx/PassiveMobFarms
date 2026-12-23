@@ -4,6 +4,12 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/PMF_26_1_26_2_NeoForge.main.iml" filepath="$PROJECT_DIR$/.idea/modules/PMF_26_1_26_2_NeoForge.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/PMF_26_3_NeoForge.main.iml" filepath="$PROJECT_DIR$/.idea/modules/PMF_26_3_NeoForge.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/PMF_26_4_1_Multi.iml" filepath="$PROJECT_DIR$/.idea/modules/PMF_26_4_1_Multi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common/PMF_26_4_1_Multi.common.main.iml" filepath="$PROJECT_DIR$/.idea/modules/common/PMF_26_4_1_Multi.common.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.gametest.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.gametest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.main.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.test.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric/PMF_26_4_1_Multi.fabric.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/neoforge/PMF_26_4_1_Multi.neoforge.main.iml" filepath="$PROJECT_DIR$/.idea/modules/neoforge/PMF_26_4_1_Multi.neoforge.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Passive Mob Farms.iml" filepath="$PROJECT_DIR$/.idea/Passive Mob Farms.iml" />
     </modules>
   </component>
