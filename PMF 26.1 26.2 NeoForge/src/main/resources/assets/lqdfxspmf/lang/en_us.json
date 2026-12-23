@@ -1,0 +1,14 @@
+{
+  "item.lqdfxspmf.chicken_totem": "Chicken Totem",
+  "item.lqdfxspmf.cow_totem": "Cow Totem",
+  "item.lqdfxspmf.pig_totem": "Pig Totem",
+  "item.lqdfxspmf.sheep_totem": "Sheep Totem",
+  "item.lqdfxspmf.egg_carton": "Egg Carton",
+  "item.lqdfxspmf.void_egg": "Void Egg",
+
+  "block.lqdfxspmf.passive_farm_block": "Passive Farm",
+  "container.lqdfxspmf.passive_farm": "Passive Farm - Animal",
+
+  "creativetab.passive_farms_title": "LqDFx's Passive Farms"
+
+}

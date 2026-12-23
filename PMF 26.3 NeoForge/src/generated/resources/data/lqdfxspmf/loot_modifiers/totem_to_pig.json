@@ -1,0 +1,19 @@
+{
+  "type": "lqdfxspmf:add_itemstack",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "neoforge:loot_table_id",
+        "loot_table_id": "minecraft:entities/pig"
+      },
+      {
+        "type": "minecraft:random_chance",
+        "chance": 0.2
+      }
+    ]
+  },
+  "stack": {
+    "id": "lqdfxspmf:pig_totem"
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/PMF_26_1_26_2_NeoForge.main.iml" filepath="$PROJECT_DIR$/.idea/modules/PMF_26_1_26_2_NeoForge.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/PMF_26_3_NeoForge.main.iml" filepath="$PROJECT_DIR$/.idea/modules/PMF_26_3_NeoForge.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Passive Mob Farms.iml" filepath="$PROJECT_DIR$/.idea/Passive Mob Farms.iml" />
+    </modules>
+  </component>
+</project>

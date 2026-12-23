@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "F": "#c:fence_gates/wooden",
+    "H": "minecraft:hay_block",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "   ",
+    "HFH",
+    "PPP"
+  ],
+  "result": {
+    "id": "lqdfxspmf:passive_farm_block"
+  }
+}

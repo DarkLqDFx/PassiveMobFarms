@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "breeding_level=0": {
+      "model": "lqdfxspmf:block/passive_farm_block_0"
+    },
+    "breeding_level=1": {
+      "model": "lqdfxspmf:block/passive_farm_block_1"
+    },
+    "breeding_level=2": {
+      "model": "lqdfxspmf:block/passive_farm_block_2"
+    },
+    "breeding_level=3": {
+      "model": "lqdfxspmf:block/passive_farm_block_3"
+    },
+    "breeding_level=4": {
+      "model": "lqdfxspmf:block/passive_farm_block_4"
+    },
+    "breeding_level=5": {
+      "model": "lqdfxspmf:block/passive_farm_block_5"
+    }
+  }
+}
